@@ -1,6 +1,6 @@
 # Catatan Proyek & Ide
 
-Repository ini digunakan untuk menyimpan catatan kerja, draf ide, dan progres harian.
+Repository ini digunakan untuk menyimpan catatan kerja, draf ide, dan progres harian.ide topik, rencana kerja, atau catatan harian
 
 ## Daftar Isi
 - **Ide & Konsep:** Kumpulan topik dan rencana awal.
